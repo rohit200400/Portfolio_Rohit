@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { profileImage } from "../assets/profileImage";
+import { fallbackProfileImage, profileImage } from "../assets/profileImage";
 import { HeroData } from "../types";
 
 interface HeroSectionProps {
@@ -96,6 +96,9 @@ const HeroSection = ({ hero }: HeroSectionProps) => {
                 alt={`${hero.name} profile`}
                 className="h-full w-full object-cover object-center"
                 loading="eager"
+                onError={(event) => {
+                  event.currentTarget.src = fallbackProfileImage;
+                }}
               />
             </div>
           </div>

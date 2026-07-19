@@ -1,5 +1,5 @@
-name: Deploy to GitHub Pages
 
+<<<<<<< HEAD
 on:
   push:
     branches: ["main"]
@@ -51,3 +51,5 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+=======
+>>>>>>> eb6907b46d05c69c56ddcc5fedda470aecab587f

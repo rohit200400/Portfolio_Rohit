@@ -203,13 +203,13 @@ export const portfolioData: PortfolioData = {
       imageLabel: "Financial insights tool preview"
     },
     {
-      name: "Enterprise Resource Hub",
+      name: "Naukri Job Scraper",
       description:
-        "A centralized platform for managing internal operations, approvals, and analytics across departments.",
-      technologies: ["ASP.NET Core", "React", "SQL Server", "Azure"],
-      githubUrl: "https://github.com/your-username/enterprise-resource-hub",
-      liveDemoUrl: "https://demo.example.com/enterprise-resource-hub",
-      imageLabel: "Dashboard preview"
+        "A robust Playwright-based Python scraper for Naukri.com with customizable search filters, multi-page extraction, parallel worker support, persistent login sessions, randomized human-like delays, and multi-level deduplication with JSONL + summary report output.",
+      technologies: ["Python", "Playwright", "python-dotenv", "Chromium", "JSONL", "Web Scraping"],
+      githubUrl: "https://github.com/rohit200400/Naukri_Scraper",
+      liveDemoUrl: "https://github.com/rohit200400/Naukri_Scraper",
+      imageLabel: "Naukri scraper results preview"
     },
     {
       name: "OrderFlow API Suite",
